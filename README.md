@@ -1,14 +1,13 @@
 <h1 align="center">Hi 👋, I'm Aarya Kulkarni</h1>
-<h3 align="center">Data Engineer at LTM | Exploring Data, Cloud & Software Technologies</h3><p align="center">
-  Learning, building, and growing through hands-on projects.
-</p>✨ About Me
-- 💼 Data Engineer at LTM.
-- 🎓 Engineering graduate in Artificial Intelligence and Data Science.
-- 🌱 Exploring data engineering, cloud platforms, and software development.
-- 💡 Interested in data processing, transformation, and building scalable solutions.
-- 🚀 Focused on continuous learning and practical problem-solving.
-💻 Tech Stack
-Programming Languages
+<h3 align="center">Data Engineer at LTM | Exploring Data, Cloud & Software Technologies</h3><p align="center">Learning, building, and growing through hands-on projects.</p><h2>✨ About Me</h2><ul>
+  <li>💼 Data Engineer at <strong>LTM</strong>.</li>
+  <li>🎓 Engineering graduate in <strong>Artificial Intelligence and Data Science</strong>.</li>
+  <li>🌱 Exploring <strong>data engineering, cloud platforms, and software development</strong>.</li>
+  <li>💡 Interested in <strong>data processing, transformation, and building scalable solutions</strong>.</li>
+  <li>🚀 Focused on <strong>continuous learning and practical problem-solving</strong>.</li>
+</ul>
+
+<h2>💻 Tech Stack</h2>Programming Languages
 <p>
   <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C"/>
   <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
@@ -58,6 +57,4 @@ Programming Languages
   <a href="https://github.com/void-learner">
     <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
-</p><p align="center">
-  <i>Learning • Building • Growing 🚀</i>
-</p>
+</p><p align="center"><i>Learning • Building • Growing 🚀</i></p>
